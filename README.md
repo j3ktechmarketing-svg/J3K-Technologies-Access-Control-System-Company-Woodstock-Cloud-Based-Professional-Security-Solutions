@@ -40,7 +40,7 @@ Cloud-based systems bring flexibility and convenience to modern security. We pro
 
 These solutions are ideal for businesses that require remote management and real-time control.
 
-☁️ **Cloud System Features**
+ **Cloud System Features**
 - Remote access via mobile or desktop  
 - Real-time alerts and notifications  
 - Secure cloud data storage  
